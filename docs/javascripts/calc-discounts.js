@@ -35,6 +35,7 @@ function izdPtInstant(y, m, d) {
   return new Date(Date.UTC(y, m, d, 10 + off, 0));
 }
 function izdEvStart(ev) { var p = ev.s.split("-"); return izdPtInstant(+p[0], +p[1] - 1, +p[2]); }
+function izdEvEnd(ev) { var p = ev.e.split("-"); return izdPtInstant(+p[0], +p[1] - 1, +p[2]); }
 
 // 10:00 PT → местное время читателя и МСК
 function izdPtNote() {
@@ -68,33 +69,47 @@ function izdDiscPlan(root) {
   var last = lv ? new Date(lv) : null;
   var pv = q(".izd-disc__priceinc").value;
   var priceInc = pv ? (function () { var p = pv.split("-"); return izdPtInstant(+p[0], +p[1] - 1, +p[2]); })() : null;
+  var rv = q(".izd-disc__release") ? q(".izd-disc__release").value : "";
   var target = q(".izd-disc__target").value;
   var now = new Date();
-  var futureRelease = last && last > now;
+  // релиз: отдельное поле; если оно пустое, а «последняя скидка» в будущем — прежний способ, это дата релиза
+  var release = rv ? new Date(rv) : (last && last > now ? last : null);
+  var futureRelease = release && release > now;
+  var relEnd = release ? release.getTime() + 30 * DAY : 0;
+  var piEnd = priceInc ? priceInc.getTime() + 30 * DAY : 0;
 
   var gates = [now.getTime()];
   if (last) gates.push(last.getTime() + 30 * DAY);
-  if (priceInc) gates.push(priceInc.getTime() + 30 * DAY);
+  if (release) gates.push(relEnd);
+  if (priceInc) gates.push(piEnd);
   var nextAllowed = new Date(Math.max.apply(null, gates));
 
-  function saleBlock(es) {
-    if (futureRelease && es.getTime() < last.getTime() + 30 * DAY) return "до релиза ещё +30 дней";
-    if (priceInc && es.getTime() < priceInc.getTime() + 30 * DAY) return "повышение цены блокирует до " + izdFmtDT(new Date(priceInc.getTime() + 30 * DAY)) + " (без исключений)";
-    return null;
+  // Сезонка освобождена только от кулдауна между скидками. Кулдаун после релиза и после повышения цены
+  // в неё не пускает; кончился посреди распродажи — войти можно с этого момента, заранее скидку не поставить.
+  function saleBlock(e) {
+    var es = izdEvStart(e).getTime(), ee = izdEvEnd(e).getTime();
+    var free = Math.max(relEnd, piEnd);
+    if (free <= Math.max(es, now.getTime())) return null; // кулдаун кончился до старта или распродажа уже идёт и он позади
+    var src = relEnd >= piEnd ? (futureRelease ? "релиз ещё впереди, после него" : "после релиза") : "после повышения цены";
+    return { late: free < ee, at: new Date(free), src: src, why: src + " 30 дней без скидок — до " + izdFmtDT(new Date(free)) };
   }
   function festBlock(es) { return es < nextAllowed; }
   function nextOk() {
     for (var i = 0; i < IZD_EVENTS.length; i++) {
       var e = IZD_EVENTS[i], es = izdEvStart(e);
       if (e.t === "nextfest" || izdDate(e.e) < izdToday()) continue;
-      if (e.t === "sale") { if (!saleBlock(es)) return e.n + " (" + izdFmt(izdDate(e.s)) + ")"; }
+      if (e.t === "sale") {
+        var sb = saleBlock(e);
+        if (!sb) return e.n + " (" + izdFmt(izdDate(e.s)) + ")";
+        if (sb.late) return e.n + " — по ходу, с " + izdFmtDT(sb.at) + ", скидку заведёшь после этого момента";
+      }
       else if (!festBlock(es)) return e.n + " (" + izdFmt(izdDate(e.s)) + ")";
     }
     return null;
   }
 
   var head;
-  if (futureRelease) head = "Релиз ещё впереди — " + izdFmt(last) + ". До него настрой <b>launch-скидку</b> (7–14 дней, ≤40%). Обычные скидки — с <b>" + izdFmtDT(nextAllowed) + "</b>.";
+  if (futureRelease) head = "Релиз ещё впереди — " + izdFmt(release) + ". До него настрой <b>launch-скидку</b> (7–14 дней, ≤40%). Обычные скидки — с <b>" + izdFmtDT(nextAllowed) + "</b>.";
   else if (nextAllowed <= now) head = "Обычную скидку можно ставить <b>уже сейчас</b>.";
   else head = "Следующую скидку можно ставить с <b>" + izdFmtDT(nextAllowed) + "</b>.";
 
@@ -102,10 +117,12 @@ function izdDiscPlan(root) {
   if (target !== "") {
     var ev = IZD_EVENTS[+target], es = izdEvStart(ev), sd = izdFmt(izdDate(ev.s));
     if (ev.t === "sale") {
-      var b = saleBlock(es);
-      body = b
-        ? '<p class="izd-disc__verdict izd-disc__v--no">✗ К «' + ev.n + '» (' + sd + ') скидку нельзя: ' + b + ".</p>"
-        : '<p class="izd-disc__verdict izd-disc__v--ok">✓ К «' + ev.n + '» (' + sd + ') скидку поставить можно — это распродажа, она вне кулдауна между скидками. Включи скидку, когда откроется опт-ин.</p>';
+      var b = saleBlock(ev);
+      body = !b
+        ? '<p class="izd-disc__verdict izd-disc__v--ok">✓ К «' + ev.n + '» (' + sd + ') скидку поставить можно — это распродажа, она вне кулдауна между скидками. Включи скидку, когда откроется опт-ин.</p>'
+        : b.late
+          ? '<p class="izd-disc__verdict izd-disc__v--warn">⏳ В «' + ev.n + '» (' + sd + ') можно войти только по ходу, с <b>' + izdFmtDT(b.at) + "</b>, когда кончатся 30 дней " + b.src.replace("релиз ещё впереди, после него", "после релиза") + ". Заранее скидку не поставить — заведи её после этого момента.</p>"
+          : '<p class="izd-disc__verdict izd-disc__v--no">✗ К «' + ev.n + '» (' + sd + ') скидку нельзя: ' + b.why + ", а распродажа кончается " + izdFmt(izdDate(ev.e)) + ".</p>";
     } else if (ev.t === "nextfest") {
       body = '<p class="izd-disc__verdict izd-disc__v--mute">«' + ev.n + '» (' + sd + ") — это про демо для нерелизных игр, не про скидки.</p>";
     } else if (festBlock(es)) {
@@ -122,7 +139,12 @@ function izdDiscPlan(root) {
       cnt++;
       var badge, cls, extra = "", dd = izdFmt(izdDate(e.s));
       if (e.t === "nextfest") { badge = "демо"; cls = "mute"; extra = " — не про скидки"; }
-      else if (e.t === "sale") { var sb = saleBlock(es2); if (sb) { badge = "нельзя"; cls = "no"; extra = " — " + sb; } else { badge = "можно"; cls = "ok"; extra = " — вне кулдауна"; } }
+      else if (e.t === "sale") {
+        var sb = saleBlock(e);
+        if (!sb) { badge = "можно"; cls = "ok"; extra = " — вне кулдауна"; }
+        else if (sb.late) { badge = "по ходу"; cls = "warn"; extra = " — войти с " + izdFmtDT(sb.at) + ", заранее скидку не поставить"; }
+        else { badge = "нельзя"; cls = "no"; extra = " — " + sb.why; }
+      }
       else if (festBlock(es2)) { badge = "кулдаун"; cls = "warn"; extra = " — по тегу без скидки"; }
       else { badge = "можно"; cls = "ok"; }
       rows += '<li><span class="izd-disc__b izd-disc__b--' + cls + '">' + badge + "</span> <b>" + e.n + "</b> (" + dd + ")" + extra + "</li>";

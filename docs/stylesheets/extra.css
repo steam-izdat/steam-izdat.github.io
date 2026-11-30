@@ -882,6 +882,7 @@ body, .md-typeset {
 }
 .izd-disc__v--ok { border-left-color: var(--izd-ok); }
 .izd-disc__v--no { border-left-color: var(--izd-danger); }
+.izd-disc__v--warn { border-left-color: var(--izd-amber); }
 .izd-disc__v--mute { border-left-color: var(--izd-line); color: var(--izd-ink-soft); }
 .izd-disc__time { font-size: 0.78rem; color: var(--izd-ink-soft); line-height: 1.5; margin: 0.55rem 0 0; }
 .izd-disc__time b { color: var(--izd-ink); }
