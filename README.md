@@ -30,8 +30,8 @@ requirements.txt      зависимости сборки
 
 ```bash
 pip install -r requirements.txt
-mkdocs serve          # http://127.0.0.1:8000 с live-reload
-mkdocs build --strict # проверить сборку как в CI
+.venv/bin/mkdocs serve -a 127.0.0.1:8000   # только localhost, не 0.0.0.0; live-reload
+.venv/bin/mkdocs build --strict # проверить сборку как в CI
 ```
 
 ## Как добавить или поправить раздел
