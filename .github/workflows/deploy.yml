@@ -23,7 +23,7 @@ jobs:
           fetch-depth: 0          # нужно для git-дат «последнее обновление»
       - uses: actions/setup-python@v6
         with:
-          python-version: "3.x"
+          python-version: "3.14"   # 3.x резолвится в 3.15 без wheel lxml — pip падает (30.11.2026)
       - run: pip install -r requirements.txt
       - run: python -m playwright install --with-deps chromium   # движок PDF-версии
       - run: mkdocs build --strict
