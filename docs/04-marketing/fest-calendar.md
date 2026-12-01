@@ -14,41 +14,42 @@ title: "Календарь фестивалей и распродаж 2026"
 
 ---
 
-## ⏰ Ближайшие дедлайны (актуально на 2026-11)
+## ⏰ Ближайшие дедлайны (актуально на 2026-12)
 
-<span class="stamp stamp--date">актуально на 2026-11</span>
+<span class="stamp stamp--date">актуально на 2026-12</span>
 
 | Когда | Что |
 |---|---|
-| 16–23 ноя | Фестиваль авто-баттлеров (по тегу) |
-| 26–30 ноя | Чёрная пятница (подсветка скидок, без opt-in; детали ниже) |
 | 17 дек – 4 янв 2027 | Зимняя распродажа (релизнутым) |
-| **10 янв 2027, 23:59 PST** | **регистрация на Next Fest февраля 2027** |
-| **18 янв / 1 фев 2027** | **Next Fest: демо и страница на ревью (для Press Preview) / финальный срок материалов.** [Все сроки](festivals.md#-тайминг-и-подготовка-к-next-fest) |
+| 18–25 мар 2027 | Весенняя распродажа (релизнутым) |
+| **25 апр 2027, 23:59 PDT** | **регистрация на Next Fest июня 2027** (фест 14–21 июня — цель Valve, не гарантия) |
+| **10 мая / 24 мая 2027** | **Next Fest: демо и страница на ревью (для Press Preview) / финальный срок материалов.** [Все сроки](festivals.md#-тайминг-и-подготовка-к-next-fest) |
 
-Сроки подачи на ревью для Next Fest сдвинулись на неделю раньше прежних (25 янв / 8 фев), сверяйся со [страницей выпуска](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/feb_2027).
+**Next Fest февраля 2027 отменён.** Valve отменила его 30.11.2026, замены не будет ([пост Valve](https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392)). Июньский фест 14–21 июня Valve называет целью, а не твёрдой датой: «it's our goal to be ready with those in time for the June fest». Новости обещаны в начале 2027 — сверяйся со [страницей выпуска](https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest/june_2027).
 
 ---
 
-## 🟢 Актуальные и будущие — ноябрь–декабрь 2026
+## 🟢 Актуальные и будущие — декабрь 2026
 
 Названия тематических фестов — ссылки на их страницу opt-in в Steamworks (нужен вход в партнёрку; окно подтверждения открывается ближе к дате).
 
 | Когда | Событие | Кому |
 |---|---|---|
-| 16–23 ноя | [Фестиваль авто-баттлеров](https://partner.steamgames.com/optin/sale/auto_battler_2026) | по тегу |
-| 26–30 ноя | Чёрная пятница (см. ниже) | релизнутым, без opt-in |
 | 17 дек – 4 янв 2027 | Зимняя распродажа | релизнутым |
 
-**Чёрная пятница — 26–30 ноября 2026.** <span class="stamp stamp--date">актуально на 2026-11</span> Даты названы в анонсах Valve от [15.01.2026](https://steamcommunity.com/groups/steamworks/announcements/detail/493837645658461608) и [15.07.2026](https://steamcommunity.com/groups/steamworks/announcements/detail/668369251018480125): «Black Friday: November 26 - November 30». В Event Calendar Steamworks её в списке нет.
+**Чёрная пятница 26–30 ноября 2026 прошла.** <span class="stamp stamp--date">актуально на 2026-12</span> Она шла с 26 ноября 10:00 PT по 30 ноября 10:00 PT, даты были в анонсах Valve от [15.01.2026](https://steamcommunity.com/groups/steamworks/announcements/detail/493837645658461608) и [15.07.2026](https://steamcommunity.com/groups/steamworks/announcements/detail/668369251018480125) и в [Event Calendar](https://partner.steamgames.com/doc/marketing/upcoming_events).
 
-Это не сезонная распродажа. По [анонсу 25.07.2025](https://steamcommunity.com/groups/steamworks/announcements/detail/532104542613932038) Steam не проводит свою распродажу, а подсвечивает игры со скидками на странице Discounts and Events. Opt-in нет, скидку ставишь сам. Участие запускает обычный 30-дневный кулдаун скидок, а вот сезонные распродажи от кулдауна освобождены: в Зимнюю (17 дек) зайти всё равно можно. Как именно Valve подсветит игры в 2026 году, когда кураторские слоты на паузе (см. ниже), не объявлено <span class="stamp stamp--check">требует проверки</span>.
+Это не сезонная распродажа. По [анонсу 25.07.2025](https://steamcommunity.com/groups/steamworks/announcements/detail/532104542613932038) Steam не проводит свою распродажу, а подсвечивает игры со скидками на странице Discounts and Events. Opt-in нет, скидку ставишь сам. Участие запускает обычный 30-дневный кулдаун скидок, а вот сезонные распродажи от кулдауна освобождены: в Зимнюю (17 дек) зайти всё равно можно.
 
 **Daily, Midweek и Weekend Deals на паузе.** <span class="stamp stamp--date">актуально на 2026-11</span> С 29.09.2026 Valve не назначает новые такие слоты, приглашения на Daily Deal не приходят, просить через саппорт бесполезно (ранее забронированные выполняются). С 2027 раздел «Скидки и события» станет персональным, дата и инструменты не объявлены ([анонс 29.09.2026](https://steamcommunity.com/groups/steamworks/announcements/detail/676258795703240952), [дока Daily Deal](https://partner.steamgames.com/doc/marketing/discounts/dailydeal)). Сезонные распродажи и фесты на 2027 на месте.
 
 <div class="cl cl-warn" markdown>
 
-**Следующий Next Fest — 22 февраля – 1 марта 2027. Регистрация до 10 января 2027, 23:59 PST.** <span class="stamp stamp--date">актуально на 2026-11</span> Октябрьский фест (19–26 окт 2026) прошёл. Ревью для Press Preview — до 18 января, финальная подача — до 1 февраля. Все сроки февраля и июня 2027 — в разборе [Участие в фестивалях](festivals.md#-тайминг-и-подготовка-к-next-fest).
+**Next Fest февраля 2027 отменён.** <span class="stamp stamp--date">актуально на 2026-12</span> Valve отменила фест 22 февраля – 1 марта 30.11.2026, замены не будет. Зарегистрированные игры Valve снимет сама: делать ничего не нужно, право на будущий фест сохранено ([пост Valve](https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392)). Октябрьский фест (19–26 окт 2026) прошёл.
+
+**Следующий — 14–21 июня 2027, регистрация до 25 апреля, 23:59 PDT.** Это цель Valve, а не гарантия: «it's our goal to be ready with those in time for the June fest», новости — в начале 2027. Ревью для Press Preview — до 10 мая, финальная подача — до 24 мая. Все сроки июня — в разборе [Участие в фестивалях](festivals.md#-тайминг-и-подготовка-к-next-fest).
+
+**Метил в февраль — два варианта.** Это вывод редакции из правила феста, не совет Valve. На фест берут только невышедшие игры, и Valve прямо ответила: вышедшая до следующего выпуска игра в нём не участвует. Поэтому либо выходишь без Next Fest в свою дату, либо держишь релиз до конца июньского феста, не раньше 21 июня 2027. Во втором варианте учитывай, что июнь Valve обещает как цель и может его сдвинуть.
 
 </div>
 
@@ -92,7 +93,7 @@ title: "Календарь фестивалей и распродаж 2026"
 | 8–15 июн | Фестиваль пуль (bullet heaven) |
 | 15–22 июн | Steam Next Fest (июньский) |
 
-## ⚪ Прошедшие в 2026 — 2-е полугодие (до ноября)
+## ⚪ Прошедшие в 2026 — 2-е полугодие
 
 | Когда | Событие |
 |---|---|
@@ -108,12 +109,14 @@ title: "Календарь фестивалей и распродаж 2026"
 | 12–19 окт | Кулинарный фестиваль |
 | 19–26 окт | Steam Next Fest (октябрьский): ~7 240 игр по данным [Зуковски](https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/), итоги в [Участии в фестивалях](festivals.md) |
 | 26 окт – 2 ноя | Steam Scream: фестиваль страшных игр |
+| 16–23 ноя | [Фестиваль авто-баттлеров](https://partner.steamgames.com/optin/sale/auto_battler_2026) |
+| 26–30 ноя | Чёрная пятница (подсветка скидок, без opt-in) |
 
 ---
 
 ## 🟦 1-е полугодие 2027 (официальные даты)
 
-Официальное расписание из [Upcoming Events](https://partner.steamgames.com/doc/marketing/upcoming_events) <span class="stamp stamp--date">актуально на 2026-11</span>. Второе полугодие 2027 Valve анонсирует позже — для него пока ориентируйся на [прошедший календарь 2026](#-прошедшие-в-2026--1-е-полугодие) как на прикидку ритма.
+Официальное расписание из [Upcoming Events](https://partner.steamgames.com/doc/marketing/upcoming_events) <span class="stamp stamp--date">актуально на 2026-12</span>. Второе полугодие 2027 Valve анонсирует позже — для него пока ориентируйся на [прошедший календарь 2026](#-прошедшие-в-2026--1-е-полугодие) как на прикидку ритма.
 
 | Когда | Событие | Кому |
 |---|---|---|
@@ -121,7 +124,7 @@ title: "Календарь фестивалей и распродаж 2026"
 | 25 янв – 1 фев | [Shop Keeper Fest](https://partner.steamgames.com/optin/sale/shop_keep_2027) | по тегу |
 | 4–8 фев | [Sheep Fest](https://partner.steamgames.com/optin/sale/sheep_2027) | по тегу |
 | 8–15 фев | [Couch Co-Op Fest](https://partner.steamgames.com/optin/sale/couch_coop_2027) | по тегу |
-| 22 фев – 1 мар | [Steam Next Fest](https://partner.steamgames.com/optin/sale/nextfest_feb_2027) | нерелизнутым с демо (один раз за жизнь игры) |
+| ~~22 фев – 1 мар~~ | Steam Next Fest — **отменён** Valve 30.11.2026 ([пост](https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392)) | — |
 | 8–15 мар | [Rhythm Fest](https://partner.steamgames.com/optin/sale/rhythm_2027) | по тегу |
 | 18–25 мар | Весенняя распродажа | релизнутым |
 | 29 мар – 5 апр | [Dinos vs Robots Fest](https://partner.steamgames.com/optin/sale/dinos_robots_2027) | по тегу |
@@ -130,7 +133,7 @@ title: "Календарь фестивалей и распродаж 2026"
 | 26 апр – 3 мая | [Fighting Fest](https://partner.steamgames.com/optin/sale/fighting_2027) | по тегу |
 | 10–17 мая | [RTS Fest](https://partner.steamgames.com/optin/sale/rts_2027) | по тегу |
 | 31 мая – 3 июн | [Mountaineering Fest](https://partner.steamgames.com/optin/sale/mountaineering_2027) | по тегу |
-| 14–21 июн | [Steam Next Fest](https://partner.steamgames.com/optin/sale/nextfest_june_2027) | нерелизнутым с демо (один раз за жизнь игры) |
+| 14–21 июн | [Steam Next Fest](https://partner.steamgames.com/optin/sale/nextfest_june_2027) — цель Valve, не гарантия | нерелизнутым с демо (один раз за жизнь игры) |
 | 24 июн – 8 июл | Летняя распродажа | релизнутым |
 
 ---
@@ -166,12 +169,8 @@ title: "Календарь фестивалей и распродаж 2026"
 
 **Ближайшие сроки подачи** <span class="stamp stamp--date">актуально на 2026-11</span> Данные из агрегатора открытых подач [howtomarketagame.com/festivals](https://howtomarketagame.com/festivals/) (Chris Zukowski); страницы организаторов, формы и условия по ИИ часто закрыты за логином, поэтому сверяй у организатора и читай правила отдельно.
 
-- **Yuri Game Festival** (юри-тематика, декабрь 2026, бесплатно) — подача до 23 ноября.
-- **The Medieval Festival** (европейское Средневековье, декабрь 2026, бесплатно; организатор Render Cube) — подача до 23 ноября.
-- **American Worlds Roadshow 2027** (игры про США, февраль 2027, бесплатно) — подача до 30 ноября; одобрение события Steam на момент проверки ещё не получено.
 - **Tribeca Games** — основной срок 2 декабря 2026 ($60), только невыпущенные игры; продлённый срок — 4 марта 2027 ([правила](https://tribecafilm.com/festival/submissions)).
 - **Rocks and Rolls** (камни, валуны, шарики, апрель 2027, бесплатно) — подача до 10 января 2027.
-- **Minimap Mystery Edition** — 18 ноября это конец голосования, а не дедлайн подачи: подача закрыта.
 
 Организатор не может брать плату за размещение на странице события в Steam: платить можно только за опции вне Steam. Если просят деньги за место в Steam — это красный флаг ([правила Valve](https://partner.steamgames.com/doc/store/promo/organizers)).
 
