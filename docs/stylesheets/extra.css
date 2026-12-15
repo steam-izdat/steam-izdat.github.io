@@ -780,7 +780,9 @@ body, .md-typeset {
   border: 1px solid var(--izd-line);
   border-radius: 2px;
   min-width: 12rem;
+  max-width: 100%;
 }
+.izd-calc__controls label { max-width: 100%; }
 .izd-calc__controls input:focus,
 .izd-calc__controls select:focus,
 .izd-calc__advbody input:focus { outline: none; border-color: var(--izd-accent); }

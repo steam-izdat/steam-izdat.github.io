@@ -123,7 +123,7 @@ Valve твои цены сама не меняет, даже когда обно
 
 - Базовую цену Valve просит не менять первые 30 дней после релиза (включая Early Access). Это политика, а не жёсткий технический запрет: если на старте допустил грубую ошибку в цене, поддержка поможет поправить раньше.
 - Размер скидки — [от 10% до 95%](https://partner.steamgames.com/doc/marketing/discounts) (потолок подняли с 90% до 95%). На практике инди чаще ставят 10–80%.
-- <span class="stamp stamp--date">актуально на 2026-09</span> У дешёвых игр потолок ниже: минимальная цена сделки в Steam — около $0.49, поэтому игру за $0.99 можно уценить максимум на 50%, за $1.99 — на 75%, за $4.99 — на 90% ([Pricing](https://partner.steamgames.com/doc/store/pricing)).
+- <span class="stamp stamp--date">актуально на 2026-12</span> У дешёвых игр потолок ниже: минимальная цена сделки в Steam — около $0.49, поэтому игру за $0.99 можно уценить максимум на 50%, за $1.99 — на 75%, за $4.99 — на 90% ([Pricing](https://partner.steamgames.com/doc/store/pricing)).
 
 **После увеличения цены:**
 
@@ -143,7 +143,7 @@ Valve твои цены сама не меняет, даже когда обно
 </div>
 
 - При уменьшении региональной цены никаких ограничений также не возникает.
-- <span class="stamp stamp--date">актуально на 2026-09</span> **Пока идёт скидка или она стоит в расписании, цену не поменять вообще** — ни поднять, ни опустить. Valve: «It's not possible to increase or decrease the base price of a product during an active discount, or while a discount is scheduled in the future» ([Discounting](https://partner.steamgames.com/doc/marketing/discounts)). Поставил скидку под сезонную распродажу за месяц — до её конца цены заморожены. Правь цены *до* того, как заводишь скидку.
+- <span class="stamp stamp--date">актуально на 2026-12</span> **Пока идёт скидка или она стоит в расписании, цену не поменять вообще** — ни поднять, ни опустить. Valve: «It's not possible to increase or decrease the base price of a product during an active discount, or while a discount is scheduled in the future» ([Discounting](https://partner.steamgames.com/doc/marketing/discounts)). Поставил скидку под сезонную распродажу за месяц — до её конца цены заморожены. Правь цены *до* того, как заводишь скидку.
 
 **Как изменить цену**
 
