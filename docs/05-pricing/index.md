@@ -23,8 +23,6 @@ Steam удерживает 30% комиссии. Разработчик полу
 
 <span class="stamp stamp--date">актуально на 2026-11</span> Определения — в [Tax FAQ Steamworks](https://partner.steamgames.com/doc/finance/taxfaq).
 
-<span class="stamp stamp--date">актуально на 2026-12</span> С 01.01.2027 Valve меняет ставки НДС: в Албании 21% вместо 20%, в Таджикистане 13% вместо 14%. С 04.01.2027 НДС 10% появится в Камбодже и Вьетнаме: сейчас Valve его там не собирает. Во всех четырёх странах налог сидит внутри цены: при той же цене net с продажи в Камбодже и Вьетнаме станет меньше примерно на 9% ([Tax FAQ](https://partner.steamgames.com/doc/finance/taxfaq), таблица To Be Collected in the Future).
-
 Пример:
 
 Если игра продаётся за $10:
